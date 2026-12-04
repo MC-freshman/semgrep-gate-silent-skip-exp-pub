@@ -11,3 +11,5 @@ Fixtures are introduced one per pull request:
 
 Workflow: `.github/workflows/semgrep.yml`, official Semgrep container image,
 `semgrep ci --config p/bandit` (no Semgrep App token available).
+
+<!-- event probe -->
